@@ -1,4 +1,3 @@
-## Getting started
 OneLog is installed from NuGet.
 ```
 Install-Package OneLog
