@@ -2,7 +2,7 @@ OneLog is installed from NuGet.
 ```
 Install-Package OneLog
 ```
-#### Firstly, you need to set up configuration in your appsetting file. 
+#### Firstly, you need to set up configuration in your appsettings file. 
 ```
 "OneLog": 
 {
