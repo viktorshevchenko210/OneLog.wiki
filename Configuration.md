@@ -14,7 +14,7 @@ Install-Package OneLog
 Description of configuration:
  * LoggerFolder - folder, where files will be created
  * FileName - name for log file
- * IsBuffered - If IsBuffered is false, logs will be written to file at once, but it will slow down your application a little bit
+ * IsBuffered - If it is false, logs will be written to file at once, but it will slow down your application a little bit
 
 #### Secondly, you add to ConfigureServices method:
 ```
